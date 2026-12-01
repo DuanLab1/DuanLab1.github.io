@@ -3,44 +3,88 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://binduanlab.org.cn/author/hua-zou-%E9%82%B9%E5%8D%8E/</loc>
+    <lastmod>2026-11-25T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
   </url><url>
     <loc>https://binduanlab.org.cn/author/sufan-wang-%E7%8E%8B%E7%94%A6%E7%92%A0/</loc>
     <changefreq>weekly</changefreq>
   </url><url>
+    <loc>https://binduanlab.org.cn/author/xinyu-zhu-%E6%9C%B1%E6%AC%A3%E9%9B%A8/</loc>
+    <lastmod>2026-11-25T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
     <loc>https://binduanlab.org.cn/author/fan-li-%E6%9D%8E%E5%87%A1/</loc>
     <changefreq>weekly</changefreq>
   </url><url>
-    <loc>https://binduanlab.org.cn/author/xinyu-zhu-%E6%9C%B1%E6%AC%A3%E9%9B%A8/</loc>
+    <loc>https://binduanlab.org.cn/author/zhiye-zhao-%E8%B5%B5%E6%B2%BB%E7%83%A8/</loc>
+    <lastmod>2026-11-25T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
   </url><url>
     <loc>https://binduanlab.org.cn/author/yuxuan-lu-%E9%99%86%E5%AE%87%E8%BD%A9/</loc>
     <changefreq>weekly</changefreq>
   </url><url>
-    <loc>https://binduanlab.org.cn/author/zhiye-zhao-%E8%B5%B5%E6%B2%BB%E7%83%A8/</loc>
-    <changefreq>weekly</changefreq>
-  </url><url>
     <loc>https://binduanlab.org.cn/author/mingli-luo-%E7%BD%97%E6%98%8E%E7%AB%8B/</loc>
+    <lastmod>2026-11-25T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
   </url><url>
-    <loc>https://binduanlab.org.cn/event/</loc>
-    <lastmod>2026-07-03T00:00:00+00:00</lastmod>
+    <loc>https://binduanlab.org.cn/publication/</loc>
+    <lastmod>2026-11-25T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
   </url><url>
     <loc>https://binduanlab.org.cn/publication-type/2/</loc>
-    <lastmod>2026-07-03T00:00:00+00:00</lastmod>
+    <lastmod>2026-11-25T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
   </url><url>
     <loc>https://binduanlab.org.cn/authors/</loc>
-    <lastmod>2026-07-03T00:00:00+00:00</lastmod>
+    <lastmod>2026-11-25T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
   </url><url>
     <loc>https://binduanlab.org.cn/author/bin-duan-%E6%AE%B5%E6%96%8C/</loc>
-    <lastmod>2026-07-03T00:00:00+00:00</lastmod>
+    <lastmod>2026-11-25T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>https://binduanlab.org.cn/tag/optimal-transport/</loc>
+    <lastmod>2026-11-25T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
   </url><url>
     <loc>https://binduanlab.org.cn/publication_types/</loc>
-    <lastmod>2026-07-03T00:00:00+00:00</lastmod>
+    <lastmod>2026-11-25T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>https://binduanlab.org.cn/software/</loc>
+    <lastmod>2026-11-25T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>https://binduanlab.org.cn/tags/</loc>
+    <lastmod>2026-11-25T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>https://binduanlab.org.cn/tag/tumorcell-line-alignment/</loc>
+    <lastmod>2026-11-25T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>https://binduanlab.org.cn/software/2027-tumor2line/</loc>
+    <lastmod>2026-11-25T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>https://binduanlab.org.cn/publication/2027-biorxiv-tumor2line/</loc>
+    <lastmod>2026-11-25T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>https://binduanlab.org.cn/event/</loc>
+    <lastmod>2026-11-17T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>https://binduanlab.org.cn/event/20261117-fittm/</loc>
+    <lastmod>2026-11-17T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>https://binduanlab.org.cn/event/20261106-ssbi/</loc>
+    <lastmod>2026-11-07T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>https://binduanlab.org.cn/event/20261019-csha/</loc>
+    <lastmod>2026-10-19T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
   </url><url>
     <loc>https://binduanlab.org.cn/event/20260704-aibc2026/</loc>
@@ -51,27 +95,11 @@
     <lastmod>2026-06-26T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
   </url><url>
-    <loc>https://binduanlab.org.cn/publication/</loc>
-    <lastmod>2026-04-09T00:00:00+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-  </url><url>
-    <loc>https://binduanlab.org.cn/author/bin-duan/</loc>
-    <lastmod>2026-04-09T00:00:00+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-  </url><url>
-    <loc>https://binduanlab.org.cn/author/hua-zou/</loc>
-    <lastmod>2026-04-09T00:00:00+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-  </url><url>
     <loc>https://binduanlab.org.cn/tag/interpretable-machine-learning/</loc>
     <lastmod>2026-04-09T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
   </url><url>
     <loc>https://binduanlab.org.cn/tag/machine-learning/</loc>
-    <lastmod>2026-04-09T00:00:00+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-  </url><url>
-    <loc>https://binduanlab.org.cn/software/</loc>
     <lastmod>2026-04-09T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
   </url><url>
@@ -91,10 +119,6 @@
     <lastmod>2026-04-09T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
   </url><url>
-    <loc>https://binduanlab.org.cn/tags/</loc>
-    <lastmod>2026-04-09T00:00:00+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-  </url><url>
     <loc>https://binduanlab.org.cn/author/xiaojie-cheng/</loc>
     <lastmod>2026-04-09T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
@@ -109,6 +133,10 @@
   </url><url>
     <loc>https://binduanlab.org.cn/news/20250917-studentenroll/</loc>
     <lastmod>2025-09-17T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>https://binduanlab.org.cn/author/bin-duan/</loc>
+    <lastmod>2025-04-30T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
   </url><url>
     <loc>https://binduanlab.org.cn/contact/</loc>
@@ -368,6 +396,10 @@
     <changefreq>weekly</changefreq>
   </url><url>
     <loc>https://binduanlab.org.cn/software/2024-spado/</loc>
+    <lastmod>2024-03-19T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+  </url><url>
+    <loc>https://binduanlab.org.cn/author/xiaojie-cheng/</loc>
     <lastmod>2024-03-19T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
   </url><url>

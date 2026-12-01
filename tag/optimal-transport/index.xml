@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Optimal transport | Duan Lab@SJTU</title>
+    <link>https://binduanlab.org.cn/tag/optimal-transport/</link>
+      <atom:link href="https://binduanlab.org.cn/tag/optimal-transport/index.xml" rel="self" type="application/rss+xml" />
+    <description>Optimal transport</description>
+    <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><lastBuildDate>Wed, 25 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>https://binduanlab.org.cn/media/logo_hu6dae494f8ff2413ae13a6270391f9ca3_2645000_300x300_fit_lanczos_3.png</url>
+      <title>Optimal transport</title>
+      <link>https://binduanlab.org.cn/tag/optimal-transport/</link>
+    </image>
+    
+    <item>
+      <title>Tumor2Line</title>
+      <link>https://binduanlab.org.cn/software/2027-tumor2line/</link>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://binduanlab.org.cn/software/2027-tumor2line/</guid>
+      <description>&lt;p&gt;Tumor2Line is an open-source population-aware computational framework explicitly designed to align tumor and cell-line populations for informed cancer cell-line selection, advancing model-specific representational fidelity in preclinical cancer research. Built upon an unbalanced optimal transport strategy, this package reframes cell-line selection as an alignment problem between tumor and cell-line populations, empowering researchers to recover documented tumor–cell line pairs more effectively than conventional similarity-based approaches. Systematic analysis across 22 cancer lineages reveals that tumor-cell-intrinsic programs are generally better preserved, whereas programs with greater tumor microenvironment dependence show lower fidelity, and Tumor2Line-selected cell lines exhibit drug-sensitivity patterns associated with clinical treatment outcomes alongside improved concordance in genetic dependency profiles with patient-derived organoids, providing a basis for more informed selection of cancer cell-line models and helping researchers interpret preclinical findings in the context of model-specific representational fidelity.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>Tumor2Line: population-aware tumor–cell line alignment for cancer cell line selection</title>
+      <link>https://binduanlab.org.cn/publication/2027-biorxiv-tumor2line/</link>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://binduanlab.org.cn/publication/2027-biorxiv-tumor2line/</guid>
+      <description></description>
+    </item>
+    
+  </channel>
+</rss>
