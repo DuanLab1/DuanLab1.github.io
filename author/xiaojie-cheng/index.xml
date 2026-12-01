@@ -1,23 +1,28 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes" ?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Xiaojie Cheng | Duan Lab@SJTU</title>
+    <title>Xiaojie Cheng# | Duan Lab@SJTU</title>
     <link>https://binduanlab.org.cn/author/xiaojie-cheng/</link>
       <atom:link href="https://binduanlab.org.cn/author/xiaojie-cheng/index.xml" rel="self" type="application/rss+xml" />
-    <description>Xiaojie Cheng</description>
-    <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><lastBuildDate>Thu, 09 Apr 2026 00:00:00 +0000</lastBuildDate>
+    <description>Xiaojie Cheng#</description>
+    <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><lastBuildDate>Tue, 19 Mar 2024 00:00:00 +0000</lastBuildDate>
     <image>
       <url>https://binduanlab.org.cn/media/logo_hu6dae494f8ff2413ae13a6270391f9ca3_2645000_300x300_fit_lanczos_3.png</url>
-      <title>Xiaojie Cheng</title>
+      <title>Xiaojie Cheng#</title>
       <link>https://binduanlab.org.cn/author/xiaojie-cheng/</link>
     </image>
     
     <item>
-      <title>SpaPheno: Linking Spatial Transcriptomics to Clinical Phenotypes with Interpretable Machine Learning</title>
-      <link>https://binduanlab.org.cn/publication/2026-gm-spapheno/</link>
-      <pubDate>Thu, 09 Apr 2026 00:00:00 +0000</pubDate>
-      <guid>https://binduanlab.org.cn/publication/2026-gm-spapheno/</guid>
+      <title>Multi-slice spatial transcriptome domain analysis with SpaDo</title>
+      <link>https://binduanlab.org.cn/publication/2024-gb-spado/</link>
+      <pubDate>Tue, 19 Mar 2024 00:00:00 +0000</pubDate>
+      <guid>https://binduanlab.org.cn/publication/2024-gb-spado/</guid>
       <description></description>
+    </item>
+    
+  </channel>
+</rss>
+tion>
     </item>
     
   </channel>
