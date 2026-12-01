@@ -10,17 +10,18 @@ sections:
       background:
         color: '#666'
         image:
-          filename: SpaPheno-2026.png
+          filename: Tumo2Line-2026.png
           filters:
             brightness: 0.6
+        size: contain            
         position: right
       content: 
       link:
         icon: link
         icon_pack: fas
         text: Link
-        url: /publication/2026-gm-spapheno/
-      title: "New publication: SpaPheno-Linking Spatial Transcriptomics to Clinical Phenotypes with Interpretable Machine Learning"
+        url: /publication/2027-biorxiv-tumor2line/
+      title: "New publication: Tumor2Line-population-aware tumor–cell line alignment for cancer cell line selection"
     - align: center
       background:
         color: '#666'
@@ -244,6 +245,7 @@ sections:
     - Researchers
     - Students
     - Intern
+    - Alumni  
   design:
     show_interests: false
     show_role: true

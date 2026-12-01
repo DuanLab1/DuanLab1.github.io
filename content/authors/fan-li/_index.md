@@ -6,10 +6,10 @@ last_name: Fan
 highlight_name: true
 superuser: false
 user_groups:
-  - Intern
+  - Alumni
 
 # Meta
-role: Remote Intern
+role: Former Remote Intern
 organizations:
   - name: Harbin Medical University
     url: ""

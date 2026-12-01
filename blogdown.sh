@@ -26,4 +26,3 @@ jupyter nbconvert --to markdown examples.ipynb
 mv -r examples_files static/img/python_img/
 ## step3: copy all the content of previous into the new markdown and correct the figures' path
 new_post('examples_final', ext='.md')
-
