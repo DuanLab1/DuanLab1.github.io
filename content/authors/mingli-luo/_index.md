@@ -35,7 +35,7 @@ social:
     link: mailto:luomingli6@163.com
 
 # Ordering key (smaller = earlier)
-weight: 40
+weight: 4
 ---
 
 My research intersts inclued machine learning, tumor heterogeneity and cancer computational research.

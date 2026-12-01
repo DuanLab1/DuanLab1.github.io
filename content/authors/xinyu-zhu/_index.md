@@ -34,7 +34,7 @@ social:
     link: mailto:zxy03420@163.com
 
 # Ordering key (smaller = earlier)
-weight: 20
+weight: 2
 ---
 
 My research interests include machine learning, artificial intelligence and data analysis. I am currently focusing on applying advanced computational methods to explore the field of spatial transcriptomics.

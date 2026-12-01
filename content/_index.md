@@ -21,7 +21,7 @@ sections:
         icon_pack: fas
         text: Link
         url: /publication/2027-biorxiv-tumor2line/
-      title: "New publication: Tumor2Line-population-aware tumor–cell line alignment for cancer cell line selection"
+      title: "New publication: Tumor2Line population-aware tumor-cell line alignment for cancer cell line selection"
     - align: center
       background:
         color: '#666'

@@ -34,7 +34,7 @@ social:
     link: mailto:2717272952@qq.com
 
 # Ordering key (smaller = earlier)
-weight: 30
+weight: 3
 ---
 
 My research interests include machine learning, data analysis and data modeling.
